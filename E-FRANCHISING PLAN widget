@@ -1,0 +1,133 @@
+<div style="text-align: center; margin-bottom: 20px;">
+  <p>
+    <strong style="color: #000000;">
+    <p style="font-size: 25px; color: #444444;">  Πακέτο Basic Plan/Monthly:</p><br> 
+      <span id="status" style="
+        background-color: #28a745;
+        color: #ffffff;
+        padding: 4px 10px;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 13px;
+      ">Ενεργή</span>
+    </strong>
+  </p>
+
+  <p style="font-size: 13px; color: #444444; margin-top: 5px;">
+    Το πλάνο σας λήγει στις : <strong>18/08/2025, 23:59</strong>
+  </p>
+
+  <p id="countdown" style="font-size: 14px; color: #e82064; margin-top: 5px; font-weight: bold;">
+    Υπολογισμός χρόνου...
+  </p>
+
+  <p style="font-size: 20px; color: #666666;">
+    <strong>Κόστος Ανανέωσης: 99,00€ μήνα</strong>
+  </p>
+
+  <div id="renewal-cta" style="display: none; text-align: center; margin-top: 30px;">
+    <a id="renewal-button" href="https://e-franchising.gr" style="
+      font-size: 15px;
+      font-weight: bold;
+      color: #ffffff;
+      text-decoration: none;
+      background-color: #FD7E14;
+      padding: 20px 40px;
+      border-radius: 10px;
+      display: inline-block;
+    " target="_blank">ΑΝΑΝΕΩΣΗ ΤΩΡΑ</a>
+  </div>
+</div>
+
+<script>
+  function updateCountdown() {
+    const now = new Date();
+    const endDate = new Date("2025-08-18T23:59:00"); // Ημερομηνία λήξης
+    const gracePeriodMs = 3 * 24 * 60 * 60 * 1000;
+    const endDateWithGrace = new Date(endDate.getTime() + gracePeriodMs);
+
+    const statusEl = document.getElementById("status");
+    const countdownEl = document.getElementById("countdown");
+    const renewalCtaEl = document.getElementById("renewal-cta");
+    const renewalBtnEl = document.getElementById("renewal-button");
+
+    const nowTime = now.getTime();
+
+    if (nowTime > endDateWithGrace.getTime()) {
+      // Εκτός περιόδου χάριτος
+      statusEl.textContent = "Ανενεργή";
+      statusEl.style.backgroundColor = "#dc3545";
+      statusEl.style.color = "#ffffff";
+
+      countdownEl.innerHTML = "Η υπηρεσία υποστήριξης έχει λήξει οριστικά.";
+      countdownEl.style.backgroundColor = "#dc3545";
+      countdownEl.style.color = "#ffffff";
+      countdownEl.style.padding = "8px";
+      countdownEl.style.borderRadius = "5px";
+
+      renewalBtnEl.textContent = "ΕΝΕΡΓΟΠΟΙΗΣΗ ΤΩΡΑ";
+      if (renewalCtaEl) renewalCtaEl.style.display = "block";
+      return;
+    }
+
+    if (nowTime > endDate.getTime()) {
+      // Είμαστε μέσα στην περίοδο χάριτος
+      const graceDistance = endDateWithGrace - now;
+      const days = Math.floor(graceDistance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((graceDistance / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((graceDistance / (1000 * 60)) % 60);
+
+      statusEl.textContent = "Ανενεργή (Περίοδος Χάριτος)";
+      statusEl.style.backgroundColor = "#fd7e14";
+      statusEl.style.color = "#ffffff";
+
+      countdownEl.innerHTML = `⚠️ Έχετε ${days} ημέρες, ${hours} ώρες και ${minutes} λεπτά για να επανενεργοποιήσετε το πακέτο σας.`;
+      countdownEl.style.backgroundColor = "#fd7e14";
+      countdownEl.style.color = "#ffffff";
+      countdownEl.style.padding = "8px";
+      countdownEl.style.borderRadius = "5px";
+
+      renewalBtnEl.textContent = "ΕΝΕΡΓΟΠΟΙΗΣΗ ΤΩΡΑ";
+      if (renewalCtaEl) renewalCtaEl.style.display = "block";
+      return;
+    }
+
+    // Ενεργό πακέτο
+    const distance = endDate - now;
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / (1000 * 60)) % 60);
+
+    if (days <= 5) {
+      statusEl.textContent = "Λήγει σύντομα";
+      statusEl.style.backgroundColor = "#fd7e14";
+      statusEl.style.color = "#ffffff";
+
+      countdownEl.innerHTML =
+        `⚠️ Η υπηρεσία λήγει σε: ${days} ημέρες, ${hours} ώρες και ${minutes} λεπτά.`;
+      countdownEl.style.backgroundColor = "#fd7e14";
+      countdownEl.style.color = "#ffffff";
+      countdownEl.style.padding = "8px";
+      countdownEl.style.borderRadius = "5px";
+
+      renewalBtnEl.textContent = "ΑΝΑΝΕΩΣΗ ΤΩΡΑ";
+      if (renewalCtaEl) renewalCtaEl.style.display = "block";
+    } else {
+      statusEl.textContent = "Ενεργή";
+      statusEl.style.backgroundColor = "#28a745";
+      statusEl.style.color = "#ffffff";
+
+      countdownEl.innerHTML =
+        `Απομένουν: ${days} ημέρες, ${hours} ώρες και ${minutes} λεπτά.`;
+      countdownEl.style.backgroundColor = "transparent";
+      countdownEl.style.color = "#e82064";
+      countdownEl.style.padding = "0";
+      countdownEl.style.borderRadius = "0";
+
+      if (renewalCtaEl) renewalCtaEl.style.display = "none";
+    }
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+</script>
