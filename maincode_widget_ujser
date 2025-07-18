@@ -1,77 +1,35 @@
 <div style="text-align: left; margin-bottom: 20px;">
-  <img src="https://www.pilas.gr/sign/logo.png" alt="Pilas.Gr Logo" style="max-width: 180px; height: auto;">
+  <img src="https://e-franchising.gr/wp-content/uploads/2025/02/logosmall.png" alt="E-franchising.gr logo" style="max-width: 180px; height: auto;">
 </div>
 
 <div>
-  <p><strong>Καλώς ήρθατε στο Admin Panel!</strong></p>
+<p>
+  <strong>Καλωσορίσατε στο <b>E-franchising.gr</b>!</strong>
+</p>
 
-  <p>
-    Αυτή η εφαρμογή έχει σχεδιαστεί και αναπτυχθεί εξ ολοκλήρου από την ομάδα του <strong>Pilas.Gr</strong>,
-    με γνώμονα την ευχρηστία, την ταχύτητα και την ασφάλεια.
-  </p>
+<p>
+  Βρίσκεστε στο προσωπικό σας πάνελ. Εδώ θα βρείτε όλα τα εργαλεία και τις λειτουργίες που χρειάζεστε για να διαχειριστείτε εύκολα και αποτελεσματικά το κατάστημά σας.
+</p>
 
-  <p>
-    Είμαστε πάντα δίπλα σας για να εξασφαλίσουμε την ομαλή λειτουργία της πλατφόρμας και τη συνεχή υποστήριξή σας.
-  </p>
+<p>
+  Η πλατφόρμα έχει σχεδιαστεί από την ομάδα μας με στόχο τη μέγιστη ευχρηστία, ταχύτητα και ασφάλεια, πλήρως προσαρμοσμένη στις ανάγκες των συνεργατών του e-franchising.gr.
+</p>
+
+<p>
+  Παρακολουθήστε την πρόοδο του καταστήματός σας, διαχειριστείτε τις ενεργές υπηρεσίες σας και μείνετε πάντα ενημερωμένοι. Η ομάδα υποστήριξης είναι δίπλα σας για οτιδήποτε χρειαστείτε.
+</p>
 
   <hr>
 
-  <p>
-    <strong style="color: #000000;">Υπηρεσία τεχνικής υποστήριξης: 
-      <span id="status" style="
-        background-color: #28a745;
-        color: #ffffff;
-        padding: 4px 10px;
-        border-radius: 5px;
-        font-weight: bold;
-        font-size: 13px;
-      ">Ενεργή</span>
-    </strong>
-  </p>
-
-  <p style="font-size: 13px; color: #444444; margin-top: 5px;">
-    Η τρέχουσα περίοδος υποστήριξης λήγει στις: <strong>25/07/2025, 18:00</strong>
-  </p>
-
-  <p id="countdown" style="font-size: 14px; color: #e82064; margin-top: 5px; font-weight: bold;">
-    Υπολογισμός χρόνου...
-  </p>
-
   <p style="margin-top: 20px;">
-    📞 <strong>Για να ανανεώσετε την υπηρεσία υποστήριξης,<br> παρακαλούμε καλέστε το 
-    <a href="tel:2104923777" style="color: #e82064; text-decoration: none;">210 492 3777</a></strong>
+    📞 <strong>Για οποιοδήποτε επείγον ζήτημα,
+	<br> μπορείτε να επικοινωνήσετε τηλεφωνικά
+	<br>Δευτέρα με Παρασκευή <strong>10:00–18:00</strong> 
+	<br>στο <a href="tel:2102204168" style="color: #e82064; text-decoration: none;">210 220 4168</a></strong>
   </p>
-
-  <p style="font-size: 12px; color: #666666;">
-    Κόστος υπηρεσίας: 40€ + ΦΠΑ / μήνα
-  </p>
+  <p>
+  📩 Για τεχνικά θέματα που αφορούν XML αρχεία, παρακαλούμε στείλτε email στο <a href="mailto:xml@e-franchising.gr">xml@e-franchising.gr</a>.
+  <br>
+  🛠️ Για γενικά θέματα υποστήριξης, χρησιμοποιήστε το <a href="mailto:support@e-franchising.gr">support@e-franchising.gr</a>.
+</p>
 </div>
-
-<script>
-  function updateCountdown() {
-    const now = new Date();
-    const endDate = new Date("2025-07-25T18:00:00");
-
-    const distance = endDate - now;
-    const statusEl = document.getElementById("status");
-
-    if (distance <= 0) {
-      document.getElementById("countdown").innerHTML = "Η υπηρεσία υποστήριξης έχει λήξει.";
-      statusEl.textContent = "Ανενεργή";
-      statusEl.style.backgroundColor = "#dc3545";
-      statusEl.style.color = "#ffffff";
-      return;
-    }
-
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((distance / (1000 * 60)) % 60);
-    const seconds = Math.floor((distance / 1000) % 60);
-
-    document.getElementById("countdown").innerHTML =
-      `Απομένουν: ${days} ημέρες, ${hours} ώρες, ${minutes} λεπτά και ${seconds} δευτερόλεπτα.`;
-  }
-
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
-</script>
