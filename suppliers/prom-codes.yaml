@@ -1,0 +1,70 @@
+version: 0.1.0
+updated_at: 2025-11-05
+canonical_case: lowercase
+description: |
+  Λίστα διαθέσιμων PROM (supplier groups) για χρήση σε φίλτρα προϊόντων
+  και πολιτικές ανά χρήστη. Οι κωδικοί τηρούνται σε πεζά γράμματα.
+
+codes:
+  - ca
+  - cb
+  - cc
+  - cd
+  - ce
+  - cf
+  - cg
+  - ch
+  - ci
+  - cj
+  - ck
+  - cl
+  - cm
+  - cn
+  - co
+  - cp
+  - cq
+  - cr
+  - cs
+  - ct
+  - cu
+  - cv
+  - cw
+  - cx
+  - cy
+  - cz
+  - da
+  - db
+  - dc
+  - dd
+  - de
+  - df
+  - dg
+  - dh
+  - di
+  - dj
+  - dk
+  - dl
+  - dm
+  - dn
+  - do
+  - dp
+  - dq
+  - dr
+  - ds
+  - dt
+  - du
+  - dv
+  - dw
+  - dx
+  - dy
+  - dz
+
+rules:
+  format: "^[a-z]{2}$"
+  expansion:
+    description: Επιτρέπεται επέκταση με νέους διγράμματους κωδικούς.
+    procedure:
+      - Καταγραφή νέου κωδικού στο YAML και σε changelog.
+      - Ενημέρωση mapping κανόνων όπου απαιτείται.
+      - Trigger re-index προϊόντων με νέο PROM.
+

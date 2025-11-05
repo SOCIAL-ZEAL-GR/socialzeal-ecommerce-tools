@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "description": "Δέντρο κατηγοριών. Τα δεδομένα συγχρονίζονται δυναμικά από Google Sheet.",
+  "source": {
+    "type": "google_sheet",
+    "url": "https://docs.google.com/spreadsheets/d/1ZNVeCXehKWbR0r6MxAHoWPKloK2ldghaHpvrdPe650M/edit?gid=0",
+    "export": "https://docs.google.com/spreadsheets/d/1ZNVeCXehKWbR0r6MxAHoWPKloK2ldghaHpvrdPe650M/export?format=csv&gid=0",
+    "last_import": null
+  },
+  "schema": {
+    "fields": [
+      "id",
+      "name",
+      "parent_id",
+      "level",
+      "path",
+      "is_leaf"
+    ],
+    "primary_key": "id",
+    "max_depth": 2
+  },
+  "categories": [],
+  "notes": "Το περιεχόμενο γεμίζει μέσω του category importer. Χρησιμοποιήστε το manifest για να συγχρονίσετε την τελευταία έκδοση."
+}
