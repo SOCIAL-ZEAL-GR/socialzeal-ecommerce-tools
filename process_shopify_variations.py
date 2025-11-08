@@ -10,9 +10,10 @@ from __future__ import annotations
 
 import argparse
 import csv
+import glob
 import os
 from collections import OrderedDict
-from typing import Dict, Iterable, List, Tuple
+from typing import Dict, Iterable, List, Optional, Tuple
 
 
 def parse_args() -> argparse.Namespace:
@@ -24,7 +25,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "input_path",
-        help="Path to the original Shopify Google Shopping export (.txt).",
+        nargs="?",
+        help=(
+            "Path to the original Shopify Google Shopping export (.txt). "
+            "If omitted, --input-dir/--pattern will be used to auto-detect the latest file."
+        ),
     )
     parser.add_argument(
         "-o",
@@ -34,6 +39,16 @@ def parse_args() -> argparse.Namespace:
             "Path to write the processed file. "
             "Defaults to <input>_option1.txt next to the input file."
         ),
+    )
+    parser.add_argument(
+        "--input-dir",
+        default=".",
+        help="Directory to search when auto-detecting the latest export file.",
+    )
+    parser.add_argument(
+        "--pattern",
+        default="Google_Shopping_*.txt",
+        help="Glob pattern for auto-detecting the latest export file.",
     )
     return parser.parse_args()
 
@@ -45,6 +60,15 @@ def derive_output_path(input_path: str, explicit_output: str | None) -> str:
     base, ext = os.path.splitext(input_path)
     ext = ext or ".txt"
     return f"{base}_option1{ext}"
+
+
+def find_latest_matching_file(directory: str, pattern: str) -> Optional[str]:
+    full_pattern = os.path.join(directory, pattern)
+    matches = glob.glob(full_pattern)
+    if not matches:
+        return None
+    matches.sort(key=os.path.getmtime, reverse=True)
+    return matches[0]
 
 
 def strip_size_from_title(title: str) -> str:
@@ -158,9 +182,18 @@ def write_rows(
 
 def main() -> None:
     args = parse_args()
-    output_path = derive_output_path(args.input_path, args.output_path)
+    input_path = args.input_path
+    if not input_path:
+        input_path = find_latest_matching_file(args.input_dir, args.pattern)
+        if not input_path:
+            raise SystemExit(
+                f"No files matched pattern '{args.pattern}' in '{args.input_dir}'."
+            )
+        print(f"Detected latest export: {input_path}")
 
-    fieldnames, rows = load_rows(args.input_path)
+    output_path = derive_output_path(input_path, args.output_path)
+
+    fieldnames, rows = load_rows(input_path)
     processed_rows = deduplicate_rows(rows)
     write_rows(output_path, fieldnames, processed_rows)
 
