@@ -37,7 +37,15 @@ def parse_args() -> argparse.Namespace:
         dest="output_path",
         help=(
             "Path to write the processed file. "
-            "Defaults to <input>_option1.txt next to the input file."
+            "Overrides any value provided via --output-name."
+        ),
+    )
+    parser.add_argument(
+        "--output-name",
+        default="google_final.csv",
+        help=(
+            "Filename to use when generating output alongside the detected input file. "
+            "Ignored when --output is specified."
         ),
     )
     parser.add_argument(
@@ -53,13 +61,16 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def derive_output_path(input_path: str, explicit_output: str | None) -> str:
+def derive_output_path(
+    input_path: str,
+    explicit_output: str | None,
+    default_name: str,
+) -> str:
     if explicit_output:
         return explicit_output
 
-    base, ext = os.path.splitext(input_path)
-    ext = ext or ".txt"
-    return f"{base}_option1{ext}"
+    directory = os.path.dirname(os.path.abspath(input_path))
+    return os.path.join(directory, default_name)
 
 
 def find_latest_matching_file(directory: str, pattern: str) -> Optional[str]:
@@ -191,7 +202,7 @@ def main() -> None:
             )
         print(f"Detected latest export: {input_path}")
 
-    output_path = derive_output_path(input_path, args.output_path)
+    output_path = derive_output_path(input_path, args.output_path, args.output_name)
 
     fieldnames, rows = load_rows(input_path)
     processed_rows = deduplicate_rows(rows)
