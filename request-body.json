@@ -1,0 +1,807 @@
+[
+
+  {
+
+    "id": 122122,
+
+    "name": "Σετ Χριστουγεννιάτικες Γιρλάντες - 10pcs - 2m*15cm - 212290 - Blue",
+
+    "slug": "set-christougenniatikes-girlantes-10pcs-2m15cm-212290-blue",
+
+    "permalink": "https://logistics.e-franchising.gr/product/set-christougenniatikes-girlantes-10pcs-2m15cm-212290-blue/",
+
+    "date_created": "2025-12-07T03:44:47",
+
+    "date_created_gmt": "2025-12-07T01:44:47",
+
+    "date_modified": "2025-12-07T17:51:57",
+
+    "date_modified_gmt": "2025-12-07T15:51:57",
+
+    "type": "simple",
+
+    "status": "publish",
+
+    "featured": false,
+
+    "catalog_visibility": "visible",
+
+    "description": "<p>Σετ Χριστουγεννιάτικες Γιρλάντες σε πανέμορφα σχέδια και εντυπωσιακούς συνδυασμούς χρωμάτων, κατασκευασμένες από υλικά υψηλής ποιότητας και ανθεκτικότητας. Μπορούν να τοποθετηθούν στο χριστουγεννιάτικο δέντρο σας ή σε οποιαδήποτε άλλη διακοσμητική σύνθεση στο σπίτι σας. Πακέτο 10 τεμαχίων σε ποικιλία χρωμάτων.</p>\n",
+
+    "short_description": "<p>Διαθέσιμο από 1 έως 3 ημέρες</p>\n",
+
+    "sku": "FTCBJ0RTC46UAZET",
+
+    "price": "11.26",
+
+    "regular_price": "11.26",
+
+    "sale_price": "",
+
+    "date_on_sale_from": null,
+
+    "date_on_sale_from_gmt": null,
+
+    "date_on_sale_to": null,
+
+    "date_on_sale_to_gmt": null,
+
+    "on_sale": false,
+
+    "purchasable": true,
+
+    "total_sales": 0,
+
+    "virtual": false,
+
+    "downloadable": false,
+
+    "downloads": [],
+
+    "download_limit": -1,
+
+    "download_expiry": -1,
+
+    "external_url": "",
+
+    "button_text": "",
+
+    "tax_status": "taxable",
+
+    "tax_class": "",
+
+    "manage_stock": true,
+
+    "stock_quantity": 100,
+
+    "backorders": "no",
+
+    "backorders_allowed": false,
+
+    "backordered": false,
+
+    "low_stock_amount": null,
+
+    "sold_individually": false,
+
+    "weight": "0.8",
+
+    "dimensions": {
+
+      "length": "",
+
+      "width": "",
+
+      "height": ""
+
+    },
+
+    "shipping_required": true,
+
+    "shipping_taxable": true,
+
+    "shipping_class": "",
+
+    "shipping_class_id": 0,
+
+    "reviews_allowed": false,
+
+    "average_rating": "0.00",
+
+    "rating_count": 0,
+
+    "upsell_ids": [],
+
+    "cross_sell_ids": [],
+
+    "parent_id": 0,
+
+    "purchase_note": "",
+
+    "categories": [
+
+      {
+
+        "id": 24,
+
+        "name": "shop",
+
+        "slug": "shop"
+
+      },
+
+      {
+
+        "id": 142,
+
+        "name": "ΔΙΑΚΟΣΜΙΣΗ ΧΩΡΟΥ",
+
+        "slug": "diakosmisi-chorou"
+
+      },
+
+      {
+
+        "id": 75,
+
+        "name": "ΕΠΟΧΙΑΚΑ",
+
+        "slug": "epochiaka"
+
+      },
+
+      {
+
+        "id": 10479,
+
+        "name": "ΣΤΟΛΙΔΙΑ",
+
+        "slug": "stolidia"
+
+      },
+
+      {
+
+        "id": 140,
+
+        "name": "ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ",
+
+        "slug": "christougenniatika"
+
+      }
+
+    ],
+
+    "brands": [],
+
+    "tags": [],
+
+    "images": [
+
+      {
+
+        "id": 122123,
+
+        "date_created": "2025-12-07T05:45:19",
+
+        "date_created_gmt": "2025-12-07T01:45:19",
+
+        "date_modified": "2025-12-07T05:45:19",
+
+        "date_modified_gmt": "2025-12-07T01:45:19",
+
+        "src": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5.jpg",
+
+        "name": "212290-5",
+
+        "alt": "",
+
+        "srcset": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5.jpg 800w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-300x300.jpg 300w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-150x150.jpg 150w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-768x768.jpg 768w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-600x600.jpg 600w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-100x100.jpg 100w",
+
+        "sizes": "(max-width: 800px) 100vw, 800px",
+
+        "thumbnail": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-5-300x300.jpg"
+
+      }
+
+    ],
+
+    "attributes": [
+
+      {
+
+        "id": 3,
+
+        "name": "Χρώμα Προϊόντος",
+
+        "slug": "pa_chroma-proiontos",
+
+        "position": 1,
+
+        "visible": true,
+
+        "variation": true,
+
+        "options": [
+
+          "Blue"
+
+        ]
+
+      },
+
+      {
+
+        "id": 1,
+
+        "name": "BRAND",
+
+        "slug": "pa_brand",
+
+        "position": 2,
+
+        "visible": true,
+
+        "variation": false,
+
+        "options": [
+
+          "Tradesor"
+
+        ]
+
+      },
+
+      {
+
+        "id": 2,
+
+        "name": "PROM",
+
+        "slug": "pa_prom",
+
+        "position": 3,
+
+        "visible": true,
+
+        "variation": false,
+
+        "options": [
+
+          "CB"
+
+        ]
+
+      }
+
+    ],
+
+    "default_attributes": [],
+
+    "variations": [],
+
+    "grouped_products": [],
+
+    "menu_order": 0,
+
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi>11.26 <span class=\"woocommerce-Price-currencySymbol\">€</span></bdi></span>",
+
+    "related_ids": [
+
+      706,
+
+      653,
+
+      691,
+
+      668,
+
+      646
+
+    ],
+
+    "meta_data": [
+
+      {
+
+        "id": 2961325,
+
+        "key": "_wp_page_template",
+
+        "value": "default"
+
+      },
+
+      {
+
+        "id": 2961347,
+
+        "key": "BRAND",
+
+        "value": "Tradesor"
+
+      },
+
+      {
+
+        "id": 2961348,
+
+        "key": "EAN",
+
+        "value": "5202506212290B"
+
+      },
+
+      {
+
+        "id": 2961349,
+
+        "key": "MPN",
+
+        "value": "5202506212290B"
+
+      },
+
+      {
+
+        "id": 2961350,
+
+        "key": "SKU_PROM",
+
+        "value": "212290_bl"
+
+      },
+
+      {
+
+        "id": 2961351,
+
+        "key": "PROM",
+
+        "value": "CB"
+
+      },
+
+      {
+
+        "id": 2961352,
+
+        "key": "Universal_lead_time",
+
+        "value": "4"
+
+      },
+
+      {
+
+        "id": 2961353,
+
+        "key": "Skroutz_lead_time",
+
+        "value": "Διαθέσιμο από 1 έως 3 ημέρες"
+
+      },
+
+      {
+
+        "id": 2961354,
+
+        "key": "Public_lead_time",
+
+        "value": "4"
+
+      },
+
+      {
+
+        "id": 2961355,
+
+        "key": "Shopflix_lead_time",
+
+        "value": "4"
+
+      },
+
+      {
+
+        "id": 2961356,
+
+        "key": "MIN_ORDER",
+
+        "value": "1"
+
+      },
+
+      {
+
+        "id": 2961357,
+
+        "key": "PLATFORMSTATUS",
+
+        "value": "ONPLATFORM"
+
+      },
+
+      {
+
+        "id": 2961358,
+
+        "key": "yith_cog_cost",
+
+        "value": "5.63"
+
+      }
+
+    ],
+
+    "stock_status": "instock",
+
+    "has_options": false,
+
+    "post_password": "",
+
+    "global_unique_id": "",
+
+    "_links": {
+
+      "self": [
+
+        {
+
+          "href": "https://logistics.e-franchising.gr/wp-json/wc/v3/products/122122",
+
+          "targetHints": {
+
+            "allow": [
+
+              "GET",
+
+              "POST",
+
+              "PUT",
+
+              "PATCH",
+
+              "DELETE"
+
+            ]
+
+          }
+
+        }
+
+      ],
+
+      "collection": [
+
+        {
+
+          "href": "https://logistics.e-franchising.gr/wp-json/wc/v3/products"
+
+        }
+
+      ]
+
+    },
+
+    "total_number_of_items": 100,
+
+    "item_order_position": 0
+
+  },
+
+  {
+
+    "id": 122126,
+
+    "name": "Σετ Χριστουγεννιάτικες Γιρλάντες - 10pcs - 2m*15cm - 212290 - Silver",
+
+    "slug": "set-christougenniatikes-girlantes-10pcs-2m15cm-212290-silver",
+
+    "permalink": "https://logistics.e-franchising.gr/product/set-christougenniatikes-girlantes-10pcs-2m15cm-212290-silver/",
+
+    "date_created": "2025-12-07T03:44:47",
+
+    "date_created_gmt": "2025-12-07T01:44:47",
+
+    "date_modified": "2025-12-07T17:52:01",
+
+    "date_modified_gmt": "2025-12-07T15:52:01",
+
+    "type": "simple",
+
+    "status": "publish",
+
+    "featured": false,
+
+    "catalog_visibility": "visible",
+
+    "description": "<p>Σετ Χριστουγεννιάτικες Γιρλάντες σε πανέμορφα σχέδια και εντυπωσιακούς συνδυασμούς χρωμάτων, κατασκευασμένες από υλικά υψηλής ποιότητας και ανθεκτικότητας. Μπορούν να τοποθετηθούν στο χριστουγεννιάτικο δέντρο σας ή σε οποιαδήποτε άλλη διακοσμητική σύνθεση στο σπίτι σας. Πακέτο 10 τεμαχίων σε ποικιλία χρωμάτων.</p>\n",
+
+    "short_description": "<p>Διαθέσιμο από 1 έως 3 ημέρες</p>\n",
+
+    "sku": "ESCBY0EH2UYRC6G1",
+
+    "price": "11.26",
+
+    "regular_price": "11.26",
+
+    "sale_price": "",
+
+    "date_on_sale_from": null,
+
+    "date_on_sale_from_gmt": null,
+
+    "date_on_sale_to": null,
+
+    "date_on_sale_to_gmt": null,
+
+    "on_sale": false,
+
+    "purchasable": true,
+
+    "total_sales": 0,
+
+    "virtual": false,
+
+    "downloadable": false,
+
+    "downloads": [],
+
+    "download_limit": -1,
+
+    "download_expiry": -1,
+
+    "external_url": "",
+
+    "button_text": "",
+
+    "tax_status": "taxable",
+
+    "tax_class": "",
+
+    "manage_stock": true,
+
+    "stock_quantity": 60,
+
+    "backorders": "no",
+
+    "backorders_allowed": false,
+
+    "backordered": false,
+
+    "low_stock_amount": null,
+
+    "sold_individually": false,
+
+    "weight": "0.8",
+
+    "dimensions": {
+
+      "length": "",
+
+      "width": "",
+
+      "height": ""
+
+    },
+
+    "shipping_required": true,
+
+    "shipping_taxable": true,
+
+    "shipping_class": "",
+
+    "shipping_class_id": 0,
+
+    "reviews_allowed": false,
+
+    "average_rating": "0.00",
+
+    "rating_count": 0,
+
+    "upsell_ids": [],
+
+    "cross_sell_ids": [],
+
+    "parent_id": 0,
+
+    "purchase_note": "",
+
+    "categories": [
+
+      {
+
+        "id": 24,
+
+        "name": "shop",
+
+        "slug": "shop"
+
+      },
+
+      {
+
+        "id": 142,
+
+        "name": "ΔΙΑΚΟΣΜΙΣΗ ΧΩΡΟΥ",
+
+        "slug": "diakosmisi-chorou"
+
+      },
+
+      {
+
+        "id": 75,
+
+        "name": "ΕΠΟΧΙΑΚΑ",
+
+        "slug": "epochiaka"
+
+      },
+
+      {
+
+        "id": 10479,
+
+        "name": "ΣΤΟΛΙΔΙΑ",
+
+        "slug": "stolidia"
+
+      },
+
+      {
+
+        "id": 140,
+
+        "name": "ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ",
+
+        "slug": "christougenniatika"
+
+      }
+
+    ],
+
+    "brands": [],
+
+    "tags": [],
+
+    "images": [
+
+      {
+
+        "id": 122127,
+
+        "date_created": "2025-12-07T05:45:21",
+
+        "date_created_gmt": "2025-12-07T01:45:21",
+
+        "date_modified": "2025-12-07T05:45:21",
+
+        "date_modified_gmt": "2025-12-07T01:45:21",
+
+        "src": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1.jpg",
+
+        "name": "212290-1",
+
+        "alt": "",
+
+        "srcset": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1.jpg 800w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-300x300.jpg 300w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-150x150.jpg 150w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-768x768.jpg 768w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-600x600.jpg 600w, https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-100x100.jpg 100w",
+
+        "sizes": "(max-width: 800px) 100vw, 800px",
+
+        "thumbnail": "https://logistics.e-franchising.gr/wp-content/uploads/2025/12/212290-1-300x300.jpg"
+
+      }
+
+    ],
+
+    "attributes": [
+
+      {
+
+        "id": 3,
+
+        "name": "Χρώμα Προϊόντος",
+
+        "slug": "pa_chroma-proiontos",
+
+        "position": 1,
+
+        "visible": true,
+
+        "variation": true,
+
+        "options": [
+
+          "Silver"
+
+        ]
+
+      },
+
+      {
+
+        "id": 1,
+
+        "name": "BRAND",
+
+        "slug": "pa_brand",
+
+        "position": 2,
+
+        "visible": true,
+
+        "variation": false,
+
+        "options": [
+
+          "Tradesor"
+
+        ]
+
+      },
+
+      {
+
+        "id": 2,
+
+        "name": "PROM",
+
+        "slug": "pa_prom",
+
+        "position": 3,
+
+        "visible": true,
+
+        "variation": false,
+
+        "options": [
+
+          "CB"
+
+        ]
+
+      }
+
+    ],
+
+    "default_attributes": [],
+
+    "variations": [],
+
+    "grouped_products": [],
+
+    "menu_order": 0,
+
+    "price_html": "<span class=\"woocommerce-Price-amount amount\"><bdi>11.26 <span class=\"woocommerce-Price-currencySymbol\">€</span></bdi></span>",
+
+    "related_ids": [
+
+      651,
+
+      640,
+
+      694,
+
+      685,
+
+      653
+
+    ],
+
+    "meta_data": [
+
+      {
+
+        "id": 2961401,
+
+        "key": "_wp_page_template",
+
+        "value": "default"
+
+      },
+
+      {
+
+        ...}
