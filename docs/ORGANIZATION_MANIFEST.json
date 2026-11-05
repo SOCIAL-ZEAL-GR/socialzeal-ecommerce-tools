@@ -1,0 +1,226 @@
+{
+  "date": "2026-11-05",
+  "repository": "socialzealadv/personal-space",
+  "previous_main_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+  "safety_branch": "archive/workspace-before-organization-2026-11-05",
+  "entries": [
+    {
+      "action": "move",
+      "from": "functions_dailydeals",
+      "to": "projects/dailydeals/functions.php",
+      "blob_sha": "f7d861ac24271757fe56a34b412742d3e8570d02",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "functions_logistics_dailydeals",
+      "to": "projects/dailydeals/logistics.php",
+      "blob_sha": "902e860018ad7a30dbe333bf27a16d6ce06b8aec",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "functions_e-franchising.gr",
+      "to": "projects/e-franchising/functions.php",
+      "blob_sha": "bd5c7b8dd3f9dd6aa03210b1c895ab108a8c1223",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "E-FRANCHISING PLAN widget",
+      "to": "projects/e-franchising/widgets/plan-status.html",
+      "blob_sha": "1ac825aa0e1da8cc4646944958efddec232e6b20",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "maincode_widget_ujser",
+      "to": "projects/e-franchising/widgets/welcome.html",
+      "blob_sha": "7c1ba7d180fe0fba24f982da6868810f338158a4",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "mapping_category_cd",
+      "to": "shared/catalog/category-mapping-cd.snippet.php",
+      "blob_sha": "579ad65f65eadea6af9ea4b1c12207d56320416f",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "move",
+      "from": "mapping_repricing_product_visibility.php",
+      "to": "shared/pricing/repricing-product-visibility.php",
+      "blob_sha": "fc4dd4eb12efcd13894e952a87f79f6f685453e3",
+      "source_commit": "e877eb1861962832b5b8e4e78299edaafd8463d4",
+      "review_status": "existing-source-unchanged"
+    },
+    {
+      "action": "collect",
+      "from": "categories/importer-spec.md",
+      "to": "specifications/product-feed/categories/importer-spec.md",
+      "blob_sha": "d42b0ca3d2c1e2ef328857894eacfb8b68836a26",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "categories/selection-rules.md",
+      "to": "specifications/product-feed/categories/selection-rules.md",
+      "blob_sha": "1d3adfbae867fde3ce4ee2b2b2fc2c660cb846e2",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "categories/tree.json",
+      "to": "specifications/product-feed/categories/tree.json",
+      "blob_sha": "117d9d139b928dd86b3d75341ecf6fd5257586fe",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "categories/ui-spec.md",
+      "to": "specifications/product-feed/categories/ui-spec.md",
+      "blob_sha": "87b62dfcf0cc8feb79358e42f6bc4e0f87f3fc35",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "categories/weights.md",
+      "to": "specifications/product-feed/categories/weights.md",
+      "blob_sha": "4a6696c23f677871b6ab9ba9836efe7fdb6e6caa",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "products/catalog-contract.md",
+      "to": "specifications/product-feed/products/catalog-contract.md",
+      "blob_sha": "c83724496e604b0752c38f426c9d2b24da71a408",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "products/locking-policy.md",
+      "to": "specifications/product-feed/products/locking-policy.md",
+      "blob_sha": "f684d105de0059331c4aa8fa290527ca51fd725f",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "products/package-limits.md",
+      "to": "specifications/product-feed/products/package-limits.md",
+      "blob_sha": "4b893463db1e67d6b3b47d41267f3b8a677f21ab",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "products/prediction-spec.md",
+      "to": "specifications/product-feed/products/prediction-spec.md",
+      "blob_sha": "c58116fa96f02fb9282c7c0160f2fb83fe6a99bf",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "products/retention-rules.md",
+      "to": "specifications/product-feed/products/retention-rules.md",
+      "blob_sha": "eeb7ba6aa508111e1ea01dc9359377242563f422",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "suppliers/prom-codes.yaml",
+      "to": "specifications/product-feed/suppliers/prom-codes.yaml",
+      "blob_sha": "4c4a282845e574303a55d895325ba738440ec850",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "suppliers/user-supplier-policy.md",
+      "to": "specifications/product-feed/suppliers/user-supplier-policy.md",
+      "blob_sha": "bc32c81408bb48ec2dbabe3bc227f323175ab5e8",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "users/model.yaml",
+      "to": "specifications/product-feed/users/model.yaml",
+      "blob_sha": "c5de260214e0ddcf034dd99df3de92f1d1d59903",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "users/packages.yaml",
+      "to": "specifications/product-feed/users/packages.yaml",
+      "blob_sha": "6b7e9d4dc1711412d22ebb1fe4502838f32b262f",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "users/permissions.md",
+      "to": "specifications/product-feed/users/permissions.md",
+      "blob_sha": "29600c72aafcf956d4332d3d6cc8a8adc81b1040",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "users/status-flow.md",
+      "to": "specifications/product-feed/users/status-flow.md",
+      "blob_sha": "c98af743585dc37e6ab22214bb98797be3792bd7",
+      "source_branch": "cursor/build-product-feed-generation-system-63f0",
+      "source_commit": "83c825218d005196ca58da48c05db2b2c79a79b8",
+      "review_status": "proposal-from-open-pr-1-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "process_shopify_variations.py",
+      "to": "experiments/shopify/process_shopify_variations.py",
+      "blob_sha": "85b4d20546056d7703cec866b2df0bc615d4729a",
+      "source_branch": "cursor/process-shopify-variations-from-text-file-51ca",
+      "source_commit": "ccb318988e8b0f2359b518e71e39827ad71173f8",
+      "review_status": "open-pr-2-not-production-approved"
+    },
+    {
+      "action": "collect",
+      "from": "TAMEIO",
+      "to": "experiments/estiasis-cash/TAMEIO.gs",
+      "blob_sha": "5977a2dd15e9f58893f730a72da1e0ed820b1f38",
+      "source_branch": "socialzealadv-patch-1",
+      "source_commit": "992f46d7353f94ddcf75d56d27a64877d4aca2ef",
+      "review_status": "legacy-source-not-production-approved"
+    }
+  ]
+}

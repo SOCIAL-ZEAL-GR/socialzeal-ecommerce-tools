@@ -1,16 +1,28 @@
-# Social Zeal — Project Workspace
+# Social Zeal — Οργανωμένος χώρος έργων
 
-Start with the **[repository directory](docs/REPOSITORY_CATALOG.md)** for links to every project, its status and the branch that contains its source.
+Ο κώδικας και οι προδιαγραφές βρίσκονται πλέον σε χωριστούς φακέλους στο `main`.
 
-| Find | Open |
+| Θέλω να βρω | Φάκελος / έργο |
 | --- | --- |
-| Company platform, SDK and plugin template | [SOCIAL-ZEAL-GR repositories](https://github.com/orgs/SOCIAL-ZEAL-GR/repositories) |
-| TALOS application | [talos-insurance-crm](https://github.com/socialzealadv/talos-insurance-crm) |
-| Estiasis documented v1.8 stable baseline | [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) |
-| Estiasis development source | [AI-ESTIASIS-APP-2026 / develop](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026/tree/develop) |
-| Existing e-commerce tools in this repository | [Workspace contents and branch map](docs/REPOSITORY_CATALOG.md#workspace-tools-in-personal-space) |
-| Company structure and remaining migration work | [Organization setup](docs/ORGANIZATION_SETUP.md) |
+| Συναρτήσεις και logistics DailyDeals | [projects/dailydeals](projects/dailydeals) |
+| Συναρτήσεις και widgets e-Franchising | [projects/e-franchising](projects/e-franchising) |
+| Κοινές αντιστοιχίσεις κατηγοριών και repricing | [shared](shared) |
+| Σχεδιασμός συστήματος product feeds | [specifications/product-feed](specifications/product-feed) |
+| Πειραματικό εργαλείο Shopify | [experiments/shopify](experiments/shopify) |
+| Παλαιός πειραματικός κώδικας ταμείου | [experiments/estiasis-cash](experiments/estiasis-cash) |
+| TALOS | [talos-insurance-crm](https://github.com/socialzealadv/talos-insurance-crm) |
+| Estiasis v1.8 — τεκμηριωμένη σταθερή βάση | [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) |
+| Estiasis — ξεχωριστή αναπτυξιακή υλοποίηση | [AI-ESTIASIS-APP-2026 / develop](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026/tree/develop) |
+| Licensing platform, SDK και plugin template | [SOCIAL-ZEAL-GR](https://github.com/orgs/SOCIAL-ZEAL-GR/repositories) |
 
-Updated 2026-11-05: descriptions and topics classify all ten repositories. The unused `AI-ESTIASIS-APP-2026-STABLE` placeholder is archived; the actual documented stable baseline remains available separately.
+## Τι ολοκληρώθηκε στις 05/11/2026
 
-Application code, branches, repository names and ownership were preserved. No repositories or files were deleted, transferred or deployed during this organization pass.
+- Μετακινήθηκαν 7 διάσπαρτα αρχεία από τη ρίζα στους κατάλληλους φακέλους.
+- Συγκεντρώθηκαν 16 αρχεία προδιαγραφών feed και 2 πειραματικά εργαλεία από υπάρχοντα branches.
+- Κάθε μεταφερμένο ή συγκεντρωμένο αρχείο χρησιμοποιεί **το ίδιο Git blob SHA** με την πηγή του. Δεν άλλαξε το περιεχόμενο του κώδικα.
+- Τα πειραματικά αρχεία και οι προδιαγραφές δεν δηλώνονται ως ελεγμένες παραγωγικές εκδόσεις. Τα υπάρχοντα pull requests παραμένουν ανοιχτά.
+- Η προηγούμενη δομή διατηρείται στο [archive/workspace-before-organization-2026-11-05](https://github.com/socialzealadv/personal-space/tree/archive/workspace-before-organization-2026-11-05).
+
+**[Κατάλογος όλων των repositories](docs/REPOSITORY_CATALOG.md)** · **[Αντιστοίχιση παλιών και νέων θέσεων](docs/FILE_MOVES.md)** · **[Έλεγχος Estiasis](docs/ESTIASIS_REVIEW.md)**
+
+Η αλλαγή οργανώνει το αποθετήριο. Δεν εκτελεί deployment και δεν αλλάζει ρυθμίσεις φιλοξενίας, πρόσβαση ή ιδιοκτησία.

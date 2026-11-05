@@ -1,0 +1,53 @@
+version: 0.1.0
+overflow_default: 0.10
+
+packages:
+  BASIC:
+    target_products: 20000
+    overflow_limit: 22000
+    description: Entry-level πακέτο για μικρά καταστήματα.
+
+  STARTER:
+    target_products: 50000
+    overflow_limit: 55000
+    description: Μεσαία γκάμα προϊόντων με περιορισμένες PROM επιλογές.
+
+  ADVANCED:
+    target_products: 150000
+    overflow_limit: 165000
+    description: Καταστήματα με ευρεία γκάμα και ανάγκη πολλαπλών marketplaces.
+
+  PRO:
+    target_products: 350000
+    overflow_limit: 385000
+    description: High-volume retailers, πλήρης κάλυψη templates.
+
+  ELITE:
+    target_products: 750000
+    overflow_limit: 825000
+    description: Enterprise. Απαιτεί επιπλέον monitoring.
+
+  CUSTOM:
+    target_products: null
+    overflow_limit: null
+    description: Προσαρμοσμένο όριο ορίζεται ανά χρήστη από admin.
+    requires_manual_limit: true
+
+policies:
+  change:
+    allowed_roles: [admin]
+    audit_required: true
+    notes: Κάθε αλλαγή πακέτου αποθηκεύει το προηγούμενο όριο για σύγκριση.
+
+  overflow:
+    formula: "ceil(target_products * (1 + overflow_default))"
+    enforcement:
+      - Αν το prediction υπερβεί το overflow_limit → warning.
+      - Αν το export ζητά > overflow_limit → μπλοκάρεται.
+
+  downgrade:
+    allowed: true
+    conditions:
+      - Χειροκίνητη επιβεβαίωση από ops ότι το projection <= νέο target.
+      - Εκκαθάριση locks που ξεπερνούν το νέο όριο.
+

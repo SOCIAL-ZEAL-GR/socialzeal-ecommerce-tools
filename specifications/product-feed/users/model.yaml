@@ -1,0 +1,159 @@
+version: 0.1.0
+schema: user
+description: |
+  Πυρήνας οντότητας χρήστη για το plugin e-franchising product management.
+  Περιλαμβάνει τα απαιτούμενα πεδία, τα enums και βασικούς κανόνες ώστε
+  η ενεργοποίηση και η διαχείριση του XML feed να γίνεται με ελεγχόμενο τρόπο.
+
+fields:
+  username:
+    type: string
+    required: true
+    unique: true
+    immutable: true
+    length:
+      min: 3
+      max: 64
+    description: Μοναδικό αναγνωριστικό χρήστη, χρησιμοποιείται και ως login.
+
+  email:
+    type: string
+    format: email
+    required: true
+    immutable: true
+    description: Σταθερό email επικοινωνίας για ειδοποιήσεις και reports.
+
+  feed_id:
+    type: string
+    required: false
+    nullable: true
+    length:
+      min: 3
+      max: 128
+    description: |
+      Αναγνωριστικό αρχείου XML. Απαιτείται για την ενεργοποίηση (`status=active`).
+    validation:
+      pattern: "^[a-z0-9\-_.]+$"
+
+  status:
+    type: enum
+    enum: [pending, active, inactive, banned]
+    default: pending
+    description: Τρέχουσα κατάσταση χρήστη/ροής feed.
+
+  package:
+    type: enum
+    enum: [BASIC, STARTER, ADVANCED, PRO, ELITE, CUSTOM]
+    required: true
+    default: BASIC
+    description: Επιλεγμένο πακέτο προϊόντων (μόνο από admin).
+
+  package_limit:
+    type: integer
+    required: true
+    derived: true
+    description: Παράγωγο όριο προϊόντων σύμφωνα με το πακέτο.
+
+  package_overflow:
+    type: float
+    required: true
+    default: 0.10
+    description: Επί τοις εκατό επιτρεπτή υπέρβαση (10%).
+
+  xml_templates:
+    type: array
+    items:
+      type: enum
+      enum: [CUSTOM, SKROUTZ, SHOPFLIX, PUBLIC, BESTPRICE]
+    description: Templates που έχει ενεργά ο χρήστης.
+
+  notes:
+    type: text
+    required: false
+    description: Εσωτερικές σημειώσεις για το λογαριασμό.
+
+  created_at:
+    type: datetime
+    default: now
+    immutable: true
+    description: Ημερομηνία δημιουργίας χρήστη.
+
+  updated_at:
+    type: datetime
+    default: now
+    auto_update: true
+    description: Τελευταία ενημέρωση εγγραφής.
+
+  created_by:
+    type: string
+    required: true
+    description: Αναγνωριστικό operator/admin που δημιούργησε τον χρήστη.
+
+  updated_by:
+    type: string
+    required: false
+    description: Αναγνωριστικό τελευταίου operator/admin που τροποποίησε τον χρήστη.
+
+rules:
+  activation_requires_feed:
+    description: Δεν επιτρέπεται `status=active` αν λείπει `feed_id`.
+
+  package_admin_only:
+    description: Μεταβολή του `package` επιτρέπεται μόνο από ρόλο `admin`.
+
+  xml_templates_admin_enable:
+    description: Οι ενεργοποιήσεις/απενεργοποιήσεις templates γίνονται από admin ή ops.
+
+relationships:
+  category_selections:
+    target: UserCategorySelection
+    type: one_to_many
+    cascade_delete: true
+
+  prom_policy:
+    target: UserPromPolicy
+    type: one_to_one
+
+  template_enablements:
+    target: UserTemplateEnablement
+    type: one_to_many
+
+  export_jobs:
+    target: ExportJob
+    type: one_to_many
+
+indexes:
+  - fields: [username]
+    unique: true
+  - fields: [email]
+    unique: true
+  - fields: [status]
+  - fields: [package]
+
+audit:
+  enabled: true
+  changelog:
+    - field: status
+      reason_required: true
+    - field: package
+      reason_required: true
+
+views:
+  public_profile:
+    fields: [username, email, status, package, xml_templates]
+  admin_detail:
+    fields:
+      - username
+      - email
+      - feed_id
+      - status
+      - package
+      - package_limit
+      - package_overflow
+      - xml_templates
+      - notes
+      - created_at
+      - updated_at
+      - created_by
+      - updated_by
+

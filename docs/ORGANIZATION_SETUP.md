@@ -5,7 +5,7 @@ Status: **initial organization completed; product migrations pending**. Updated 
 Organization: https://github.com/SOCIAL-ZEAL-GR
 Current personal account: https://github.com/socialzealadv
 
-The GitHub connection can access both accounts. Three private company repositories now exist: `socialzeal-license-platform`, `socialzeal-plugin-sdk` and `socialzeal-plugin-template`, each initialized with a README. Descriptions and topics classify all ten repositories. The unused personal `AI-ESTIASIS-APP-2026-STABLE` placeholder was archived with user authorization. Application source, branches, names, ownership and deployment targets were preserved. See [the current directory](REPOSITORY_CATALOG.md).
+The GitHub connection can access both accounts. Three private company repositories now exist: `socialzeal-license-platform`, `socialzeal-plugin-sdk` and `socialzeal-plugin-template`, each initialized with a README. Descriptions and topics classify all ten repositories. The unused personal `AI-ESTIASIS-APP-2026-STABLE` placeholder was archived with user authorization. Application source contents, existing branches, repository names, ownership and deployment targets were preserved. A later authorized organization pass moved workspace files into project/function folders and collected branch artifacts with identical blob SHAs. See [the current directory](REPOSITORY_CATALOG.md).
 
 ## Target repository map
 
@@ -54,7 +54,7 @@ At https://github.com/organizations/SOCIAL-ZEAL-GR/repositories choose **New rep
 
 For existing `talos-insurance-crm`, use **Settings > General > Danger Zone > Transfer ownership** on the original repository *after* completing the preflight; GitHub transfers preserve commit history, but external dependencies must be checked.
 
-The authorized first pass is complete. It did not rename, delete, transfer, force-push, change visibility, change default branches, alter access or modify application source files. Only the verified placeholder was archived; all source-bearing repositories and branches remain available. Further migrations require a dependency audit and a specific plan.
+The metadata pass and actual workspace folder organization are complete. Seven root source files were relocated and 18 branch artifacts were collected without changes to their source contents. Existing branches were preserved, and a branch records the previous workspace layout. No repository was renamed, deleted or transferred; visibility, default branch names, access and deployments were unchanged. Only the verified placeholder is archived. See FILE_MOVES.md and ESTIASIS_REVIEW.md.
 
 ## Where to find everything
 
@@ -63,3 +63,12 @@ The authorized first pass is complete. It did not rename, delete, transfer, forc
 - Existing personal repositories: https://github.com/socialzealadv?tab=repositories
 - Current catalog: https://github.com/socialzealadv/personal-space/blob/main/docs/REPOSITORY_CATALOG.md
 - This plan: https://github.com/socialzealadv/personal-space/blob/main/docs/ORGANIZATION_SETUP.md
+
+## Workspace organization completed 2026-11-05
+
+- [x] Relocate seven mixed root files into projects/dailydeals, projects/e-franchising and shared folders.
+- [x] Collect 16 feed specifications and two experimental scripts from existing branches without modifying their blobs.
+- [x] Preserve the previous layout on archive/workspace-before-organization-2026-11-05.
+- [x] Compare source blob sets across all four Estiasis repositories with code. They are not byte-identical duplicates; preserve them pending functional consolidation.
+
+[File moves and provenance](FILE_MOVES.md) · [Estiasis review](ESTIASIS_REVIEW.md).
