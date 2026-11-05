@@ -4,11 +4,11 @@
 
 | Ρόλος | Repository / branch |
 | --- | --- |
-| Τεκμηριωμένη σταθερή βάση v1.8 | [AI-ESTIASIS-APP-2026-15072026 / main](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) |
-| Ξεχωριστή αναπτυξιακή υλοποίηση | [AI-ESTIASIS-APP-2026 / develop](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026/tree/develop) |
-| Παλαιότερη βάση | [ai-estiasis-app](https://github.com/socialzealadv/ai-estiasis-app) |
-| Παλαιά έκδοση v1.6 | [ESTIASIS-AI-V16 / release/app16-stable](https://github.com/socialzealadv/ESTIASIS-AI-V16/tree/release/app16-stable) |
-| Άδειο placeholder που ήδη αρχειοθετήθηκε | [AI-ESTIASIS-APP-2026-STABLE](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-STABLE) |
+| Τεκμηριωμένη σταθερή βάση v1.8 | [AI-ESTIASIS-APP-2026-15072026 / main](https://github.com/SOCIAL-ZEAL-GR/estiasis-platform) |
+| Ξεχωριστή αναπτυξιακή υλοποίηση | [AI-ESTIASIS-APP-2026 / develop](https://github.com/SOCIAL-ZEAL-GR/estiasis-development/tree/develop) |
+| Παλαιότερη βάση | [ai-estiasis-app](https://github.com/SOCIAL-ZEAL-GR/legacy-estiasis-early) |
+| Παλαιά έκδοση v1.6 | [ESTIASIS-AI-V16 / release/app16-stable](https://github.com/SOCIAL-ZEAL-GR/legacy-estiasis-v16/tree/release/app16-stable) |
+| Άδειο placeholder που ήδη αρχειοθετήθηκε | [AI-ESTIASIS-APP-2026-STABLE](https://github.com/SOCIAL-ZEAL-GR/estiasis-development-STABLE) |
 
 ## Αποτέλεσμα σύγκρισης
 
