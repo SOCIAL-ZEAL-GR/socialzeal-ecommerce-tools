@@ -1,57 +1,60 @@
 # Social Zeal — GitHub Repository Directory
 
-> Updated: 2026-11-05. This file is a navigation and organization index, not a deployment or migration instruction. All listed repositories are currently private and belong to the personal GitHub account `socialzealadv`.
+Updated: **2026-11-05**. Ten private repositories: seven under `socialzealadv` (one archived) and three under `SOCIAL-ZEAL-GR`.
 
-## Existing repositories
+## Company repositories — SOCIAL-ZEAL-GR
 
-| Repository | Purpose / current assessment | Notes |
+These repositories exist and have a README, description and topics. Application implementation is pending.
+
+| Repository | Purpose | Status |
 | --- | --- | --- |
-| [talos-insurance-crm](https://github.com/socialzealadv/talos-insurance-crm) | TALOS Insurance CRM (PHP/MySQL) | README documents the deployed RC9 source on `main` and the UI concept on `design/app-interface`. Keep private; do not deploy merely by modifying GitHub. |
-| [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) | Estiasis Apps Script verified v1.8 stable baseline (per its README) | Its README identifies `apps-script/central-control` as the authoritative source for that snapshot. |
-| [AI-ESTIASIS-APP-2026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026) | Restaurant cash, personnel, payroll and operations application | Compare with Estiasis snapshots before consolidation. |
-| [AI-ESTIASIS-APP-2026-STABLE](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-STABLE) | Estiasis named STABLE | Appears empty by repository-size metadata; do not assume it is the current source of truth. |
-| [ESTIASIS-AI-V16](https://github.com/socialzealadv/ESTIASIS-AI-V16) | Estiasis V16 repository | No root README found in the initial review. |
-| [ai-estiasis-app](https://github.com/socialzealadv/ai-estiasis-app) | Estiasis application repository | Minimal README; needs comparison before any merge or archive. |
-| [personal-space](https://github.com/socialzealadv/personal-space) | Personal workspace and this index | This directory is administrative documentation only. |
+| [socialzeal-license-platform](https://github.com/SOCIAL-ZEAL-GR/socialzeal-license-platform) | One central licensing platform for commercial plugins and connectors | Planned project; README only |
+| [socialzeal-plugin-sdk](https://github.com/SOCIAL-ZEAL-GR/socialzeal-plugin-sdk) | Shared licensing and update client SDK | Planned project; README only |
+| [socialzeal-plugin-template](https://github.com/SOCIAL-ZEAL-GR/socialzeal-plugin-template) | Reusable WordPress plugin and connector starter | Planned project; README only |
 
-## Intended company structure — not created yet
+The central platform is shared across products; individual connectors do not each need their own licensing server.
 
-A separate `Social Zeal` GitHub organization is proposed, with independent private repositories:
+## Personal repositories — socialzealadv
 
-- `socialzeal-license-platform`: **one** central licensing authority for all commercial products.
-- `socialzeal-plugin-sdk`: shared plugin licensing/update client.
-- `socialzeal-plugin-template`: reusable connector skeleton.
-- `wp-connector-oktabit`: Oktabit WordPress connector.
-- `wp-connector-logicom`: Logicom WordPress connector.
-- `talos-insurance-crm`: TALOS application.
-- An Estiasis repository, after an authoritative-source audit.
+| Repository | Classification | Where to find the work |
+| --- | --- | --- |
+| [talos-insurance-crm](https://github.com/socialzealadv/talos-insurance-crm) | Active product | `main` records the supplied RC9 PHP/MySQL source. UI work is preserved on `design/app-interface` and `feat/php-interface`. This does not establish that GitHub contains the latest hosting version. |
+| [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) | Documented v1.8 stable baseline | `main/apps-script/central-control`; README records a 2026-07-15 baseline. Preserve `archive/last-saved-2026-07-13` and `feature/operational-master-builder-v2`. Historical validation was not rerun in this account cleanup. |
+| [AI-ESTIASIS-APP-2026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026) | Development work | [`develop`](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026/tree/develop) contains 160 files at inspection, while `main` contains only the initial README and Git attributes. Feature and cleanup branches also contain implementation. Do not judge this repository by `main` alone. |
+| [ai-estiasis-app](https://github.com/socialzealadv/ai-estiasis-app) | Earlier implementation / reference | `main` and `app-1.6-rebuild` pointed to the same commit during inspection. Contains cash, finance, personnel, central settings and supporting documentation. |
+| [ESTIASIS-AI-V16](https://github.com/socialzealadv/ESTIASIS-AI-V16) | Legacy v1.6 reference | [`release/app16-stable`](https://github.com/socialzealadv/ESTIASIS-AI-V16/tree/release/app16-stable) contains six cash installer scripts plus notes and Git attributes. `main` is mostly notes. |
+| [personal-space](https://github.com/socialzealadv/personal-space) | Workspace index and mixed e-commerce tools | See the file and branch map below. Existing source remains in place. |
+| [AI-ESTIASIS-APP-2026-STABLE](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-STABLE) | **Archived placeholder** | README and Git attributes only; one branch and one initial commit at inspection. Archived with user authorization on 2026-11-05. This is not the documented v1.8 stable application source. |
 
-These proposed repositories do **not** exist as a result of this document.
+Repository names and file counts alone do not prove code equivalence, deployment status or whether a branch has been merged. The repositories that contain source remain unarchived pending a full comparison.
 
-## Rules for safe organization
+## Workspace tools in personal-space
 
-1. Keep proprietary repositories private by default.
-2. Do not rename, transfer, archive, delete, force-push or consolidate repositories without checking source history and dependencies.
-3. Do not change application source code when updating repository navigation or documentation.
-4. Use feature branches and pull requests for development changes; protect production-relevant default branches where available.
-5. Never commit API keys, customer data, SQL backups, environment credentials, production ZIP secrets or licensing signing keys.
-6. GitHub is for source, version control and release pipelines. The Social Zeal Licensing Platform is the authority for customer licensing, domain activations and entitled update downloads.
-7. For future licensing integration, apply shared SDK changes in isolated development branches with product-specific testing.
+Source files were indexed, not moved or edited.
+
+| Group | Existing files or branches |
+| --- | --- |
+| DailyDeals functions and logistics | [`functions_dailydeals`](../functions_dailydeals), [`functions_logistics_dailydeals`](../functions_logistics_dailydeals) |
+| e-Franchising functions and widgets | [`functions_e-franchising.gr`](../functions_e-franchising.gr), [`E-FRANCHISING PLAN widget`](../E-FRANCHISING%20PLAN%20widget), [`maincode_widget_ujser`](../maincode_widget_ujser) |
+| Category mapping and repricing | [`mapping_category_cd`](../mapping_category_cd), [`mapping_repricing_product_visibility.php`](../mapping_repricing_product_visibility.php); preserved branch `REPRICES` |
+| Feed generation | Branch `cursor/build-product-feed-generation-system-63f0` contains additional files beyond `main` |
+| Shopify utility | Branch `cursor/process-shopify-variations-from-text-file-51ca` contains `process_shopify_variations.py` |
+| Other work to review | `cursor/analyze-user-feedback-trends-gpt-5.1-codex-high-0768`, `cursor/fix-product-sync-stock-gpt-5.1-codex-78e1`, `cursor/optimize-wp-all-import-speed-e4a0`, `socialzealadv-patch-1` |
+
+Before extracting tools into separate company repositories, compare their branches, identify the authoritative versions and check any integrations. No branch was merged or removed in this pass.
 
 ## How to find everything
 
-- [GitHub account](https://github.com/socialzealadv)
-- [All account repositories](https://github.com/socialzealadv?tab=repositories)
-- [This repository directory](https://github.com/socialzealadv/personal-space/blob/main/docs/REPOSITORY_CATALOG.md)
-- [TALOS README](https://github.com/socialzealadv/talos-insurance-crm/blob/main/README.md)
-- [Estiasis baseline README](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026/blob/main/README.md)
+- [Company repositories](https://github.com/orgs/SOCIAL-ZEAL-GR/repositories): platform, SDK and plugin template.
+- [Personal repositories](https://github.com/socialzealadv?tab=repositories): TALOS, Estiasis and workspace tools.
+- Look for topics: `active-product`, `stable-baseline`, `development`, `legacy-reference`, `workspace-index`, `planned-project` and `placeholder`.
+- The placeholder remains accessible as a private archive and can be unarchived from its settings.
+- [Organization setup and future migration plan](ORGANIZATION_SETUP.md).
 
-## Next manual/administrative steps
+## Completed and remaining work
 
-- Create the company GitHub organization (the current connected GitHub integration cannot create it).
-- Decide organization handle and ownership policy.
-- Verify references, webhooks, integrations, GitHub Actions and deployment dependencies before transfers.
-- Audit Estiasis histories and files before choosing which repository remains the canonical development source.
-- Add documented descriptions/topics, branch protection, and teams using GitHub repository/organization settings.
+Completed: descriptions and topics for all ten repositories; archive of the unused placeholder; updated navigation and workspace inventory.
 
-No repository moves, source-code modifications, or licensing integrations are implied by this catalog.
+Pending: source comparison and canonical Estiasis development decision; deployment/integration audit before TALOS transfer; extraction of workspace tools; verified connector source import; licensing implementation; team and branch policy configuration.
+
+All repositories remain private. This pass changed metadata, the archive status of one placeholder and administrative documentation only. It did not change application code, default branches, repository names, ownership, access permissions or deployment targets.
