@@ -10,7 +10,6 @@
 | [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) | Estiasis Apps Script verified v1.8 stable baseline (per its README) | Its README identifies `apps-script/central-control` as the authoritative source for that snapshot. |
 | [AI-ESTIASIS-APP-2026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026) | Restaurant cash, personnel, payroll and operations application | Compare with Estiasis snapshots before consolidation. |
 | [AI-ESTIASIS-APP-2026-STABLE](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-STABLE) | Estiasis named STABLE | Appears empty by repository-size metadata; do not assume it is the current source of truth. |
-| [AI-ESTIASIS-APP-2026-15072026](https://github.com/socialzealadv/AI-ESTIASIS-APP-2026-15072026) | Dated Estiasis snapshot | Preserve its historical commits, tags and branches. |
 | [ESTIASIS-AI-V16](https://github.com/socialzealadv/ESTIASIS-AI-V16) | Estiasis V16 repository | No root README found in the initial review. |
 | [ai-estiasis-app](https://github.com/socialzealadv/ai-estiasis-app) | Estiasis application repository | Minimal README; needs comparison before any merge or archive. |
 | [personal-space](https://github.com/socialzealadv/personal-space) | Personal workspace and this index | This directory is administrative documentation only. |
